@@ -31,9 +31,9 @@
       content="https://jakirhossaincde.github.io/jakir_hossain/assets/images/jakir-hossain-graduation.jpg"
     />
     <meta name="twitter:card" content="summary" />
-    <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="assets/icons/favicon.svg?v=20261015" type="image/svg+xml" />
     <script src="assets/theme.js"></script>
-    <link rel="stylesheet" href="assets/portfolio.css" />
+    <link rel="stylesheet" href="assets/portfolio.css?v=20261015" />
     <script src="assets/portfolio.js" defer></script>
     <script type="application/ld+json">
       {
@@ -94,7 +94,7 @@
     <header class="site-header">
       <div class="container header-inner">
         <a class="brand" href="#home" aria-label="Md. Jakir Hossain, home"
-          ><span class="brand-mark" aria-hidden="true">jh<span>.</span></span
+          ><span class="brand-mark" aria-hidden="true">mj<span>.</span></span
           ><span class="brand-name"
             >MD. JAKIR HOSSAIN<span>Geospatial researcher</span></span
           ></a
@@ -116,11 +116,11 @@
           ></a>
         </nav>
         <div class="theme-switch" role="group" aria-label="Colour theme" hidden>
-          <button type="button" data-theme-choice="light" aria-pressed="true">
-            <svg class="icon" aria-hidden="true"><use href="#sun" /></svg>Day
+          <button type="button" data-theme-choice="light" aria-label="Day theme" title="Day theme" aria-pressed="true">
+            <svg class="icon" aria-hidden="true"><use href="#sun" /></svg>
           </button>
-          <button type="button" data-theme-choice="dark" aria-pressed="false">
-            <svg class="icon" aria-hidden="true"><use href="#moon" /></svg>Night
+          <button type="button" data-theme-choice="dark" aria-label="Night theme" title="Night theme" aria-pressed="false">
+            <svg class="icon" aria-hidden="true"><use href="#moon" /></svg>
           </button>
         </div>
       </div>
@@ -218,7 +218,7 @@
             data-filter="all"
             aria-pressed="true"
           >
-            All work <span>6</span></button
+            All work <span>7</span></button
           ><button
             type="button"
             class="filter-button"
@@ -311,20 +311,30 @@
             </div>
           </article>
           <article class="project project-card" data-category="research">
-            <div class="project-cover flood-cover">
-              <span class="micro-label">FLOOD RISK / BANGLADESH</span>
-              <div class="cover-stat">57.09<span>%</span></div>
-              <p>of the study area inundated<br />during the 2022 Haor flood</p>
-              <span class="cover-bottom"
-                >SCIENTIFIC REPORTS · 2026
-                <svg class="icon"><use href="#external" /></svg
-              ></span>
-            </div>
+            <a
+              class="project-cover research-cover"
+              href="assets/images/haor-flood-inundation-figure-4c.jpg"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="View the full flood-inundation map from Figure 4c of the Haor study"
+              ><img
+                src="assets/images/haor-flood-inundation-figure-4c.jpg"
+                width="479"
+                height="458"
+                loading="lazy"
+                alt="Original Sentinel-1 analysis map of the northeastern Haor region: yellow indicates flood inundation and blue indicates water bodies."
+            /></a>
             <div class="project-body">
               <h3>Understanding flash-flood impacts</h3>
               <p>
                 Sentinel-1 flood mapping and exposure analysis to support
                 integrated mitigation planning in northeastern Bangladesh.
+              </p>
+              <p class="image-credit">
+                Fig. 4c · Hossain &amp; Mahmud (2026),
+                <a href="https://doi.org/10.1038/s41598-026-66558-2" target="_blank" rel="noopener noreferrer">Scientific Reports</a>.
+                Original map, unchanged ·
+                <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener noreferrer">CC BY-NC-ND 4.0</a>.
               </p>
               <div class="tags">
                 <span>Sentinel-1 SAR</span><span>Flood exposure</span>
@@ -408,9 +418,9 @@
               ></a>
             </div>
           </article>
-          <article class="project project-compact" data-category="web">
+          <article class="project project-card project-web" data-category="web">
             <a
-              class="compact-image"
+              class="project-image"
               href="https://jakirhossaincde.github.io/SalzburgCityExplorer/"
               target="_blank"
               rel="noopener noreferrer"
@@ -422,13 +432,15 @@
                 loading="lazy"
                 alt="Salzburg City Explorer interactive map with route-planning controls"
             /></a>
-            <div>
+            <div class="project-body">
               <p class="project-kicker">WEB MAPPING / LEAFLET</p>
               <h3>Salzburg City Explorer</h3>
               <p>
-                An interactive map for exploring attractions and planning routes
-                through Salzburg.
+                Explore Salzburg’s attractions, switch map layers and plan a
+                sightseeing route in an interactive Leaflet prototype.
               </p>
+              <div class="tags"><span>Leaflet</span><span>Route planning</span></div>
+              <div class="project-actions">
               <a
                 class="text-link"
                 href="https://jakirhossaincde.github.io/SalzburgCityExplorer/"
@@ -436,40 +448,77 @@
                 rel="noopener noreferrer"
                 >Explore the map <svg class="icon"><use href="#external" /></svg
               ></a>
+              <a class="subtle-link" href="https://github.com/JakirHossainCDE/SalzburgCityExplorer" target="_blank" rel="noopener noreferrer" aria-label="Salzburg City Explorer source code on GitHub">GitHub ↗</a>
+              </div>
             </div>
           </article>
-          <article class="project project-compact" data-category="web">
+          <article class="project project-card project-web" data-category="web applied">
             <a
-              class="compact-image"
+              class="project-image"
               href="https://jakirhossaincde.github.io/ju_transport/"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Open JU Transport"
               ><img
-                src="images/project_112.JPG"
-                width="1364"
-                height="636"
+                src="assets/images/ju-transport-routes.svg"
+                width="960"
+                height="600"
                 loading="lazy"
-                alt="Jahangirnagar University transport web map with colour-coded bus routes"
+                alt="JU Transport route map showing seven colour-coded routes between Dhaka and Jahangirnagar University campus"
             /></a>
-            <div>
+            <div class="project-body">
               <p class="project-kicker">WEB MAPPING / TRANSPORT</p>
               <h3>JU Transport</h3>
               <p>
-                A university transport interface bringing bus routes, schedules
-                and location tools together.
+                Find seven campus bus routes, browse reference timetables and
+                save journeys, with community GPS-sharing tools for students
+                and drivers.
               </p>
+              <div class="tags"><span>Leaflet</span><span>GPS sharing</span></div>
+              <div class="project-actions">
               <a
                 class="text-link"
                 href="https://jakirhossaincde.github.io/ju_transport/"
                 target="_blank"
                 rel="noopener noreferrer"
-                >Explore the application
+                >Open the app
                 <svg class="icon"><use href="#external" /></svg
               ></a>
+              <a class="subtle-link" href="https://github.com/JakirHossainCDE/ju_transport" target="_blank" rel="noopener noreferrer" aria-label="JU Transport source code on GitHub">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+          <article class="project project-card project-web" data-category="web applied">
+            <a class="project-image" href="https://jakirhossaincde.github.io/UHM/" target="_blank" rel="noopener noreferrer" aria-label="Open WEX — Weather and Environment Explorer">
+              <img src="assets/images/wex-weather-explorer.svg" width="960" height="600" loading="lazy" alt="WEX project illustration with symbols for temperature, humidity, wind, rain and air quality" />
+            </a>
+            <div class="project-body">
+              <p class="project-kicker">WEB MAPPING / WEATHER</p>
+              <h3>WEX</h3>
+              <p>
+                Weather &amp; Environment Explorer brings temperature, humidity,
+                wind, rain and air quality into one map, with location forecasts,
+                comparisons and animated wind arrows.
+              </p>
+              <div class="tags"><span>Open-Meteo</span><span>Environmental layers</span></div>
+              <div class="project-actions">
+                <a class="text-link" href="https://jakirhossaincde.github.io/UHM/" target="_blank" rel="noopener noreferrer">Explore WEX <svg class="icon"><use href="#external" /></svg></a>
+                <a class="subtle-link" href="https://github.com/JakirHossainCDE/UHM" target="_blank" rel="noopener noreferrer" aria-label="WEX source code on GitHub">GitHub ↗</a>
+              </div>
             </div>
           </article>
         </div>
+        <details class="repository-directory">
+          <summary>More projects on GitHub <span>6 repositories</span></summary>
+          <ul class="repository-list">
+            <li><a href="https://github.com/JakirHossainCDE/FindMyRoute" target="_blank" rel="noopener noreferrer"><strong>FindMyRoute <span aria-hidden="true">↗</span></strong><span>City sightseeing routes with CSV imports and optimisation algorithms.</span></a></li>
+            <li><a href="https://github.com/JakirHossainCDE/lahore-uhi-mapper" target="_blank" rel="noopener noreferrer"><strong>Lahore UHI Mapper <span aria-hidden="true">↗</span></strong><span>Satellite-based urban heat mapping with Leaflet and Google Earth Engine.</span></a></li>
+            <li><a href="https://github.com/JakirHossainCDE/mein-salzburg" target="_blank" rel="noopener noreferrer"><strong>MeinSalzburg <span aria-hidden="true">↗</span></strong><span>Explore city services, nearby amenities and accessibility in Salzburg.</span></a></li>
+            <li><a href="https://github.com/JakirHossainCDE/UHI-Detector" target="_blank" rel="noopener noreferrer"><strong>UHI Detector <span aria-hidden="true">↗</span></strong><span>Research notebooks exploring Landsat temperature, vegetation and land-cover models.</span></a></li>
+            <li><a href="https://github.com/JakirHossainCDE/A4_Assignment" target="_blank" rel="noopener noreferrer"><strong>Geospatial Python toolkit <span aria-hidden="true">↗</span></strong><span>OSMnx and Folium coursework with reusable mapping functions.</span></a></li>
+            <li><a href="https://github.com/JakirHossainCDE/Test_xcwc" target="_blank" rel="noopener noreferrer"><strong>Leaflet data experiment <span aria-hidden="true">↗</span></strong><span>An early GeoJSON and Google Apps Script mapping prototype.</span></a></li>
+          </ul>
+        </details>
         <a
           class="section-end-link"
           href="https://github.com/JakirHossainCDE"

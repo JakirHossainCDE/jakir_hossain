@@ -346,9 +346,9 @@ h4 {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 5px;
-  min-height: 32px;
-  padding: 6px 9px;
+  width: 44px;
+  min-height: 44px;
+  padding: 10px;
   border: 0;
   border-radius: 50px;
   background: transparent;
@@ -361,8 +361,8 @@ h4 {
   color: var(--paper);
 }
 .theme-switch .icon {
-  width: 13px;
-  height: 13px;
+  width: 18px;
+  height: 18px;
 }
 .menu-toggle {
   display: none;
@@ -715,25 +715,16 @@ h4 {
   font-size: 8px;
   letter-spacing: 1.6px;
 }
-.flood-cover {
-  background: #234c49;
-  color: #edf2e8;
+.project-cover.research-cover {
+  display: block;
+  padding: 8px;
+  background: #fff;
+  border-bottom: 1px solid var(--line);
 }
-.cover-stat {
-  font: 64px/1 var(--serif);
-  letter-spacing: -2px;
-  margin-top: 16px;
-}
-.cover-stat span {
-  font-size: 28px;
-  letter-spacing: 0;
-  margin-left: 3px;
-}
-.flood-cover p {
-  font-size: 10px;
-  line-height: 1.6;
-  margin-top: 7px;
-  color: #cad9d1;
+.research-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
 }
 .cover-bottom {
   position: absolute;
@@ -790,6 +781,108 @@ h4 {
 .project-body .text-link {
   font-size: 11px;
   align-self: flex-start;
+}
+.project-body .image-credit {
+  font-size: 10px;
+  line-height: 1.65;
+  margin-top: -6px;
+}
+.image-credit a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.project-image {
+  display: block;
+  flex-shrink: 0;
+  aspect-ratio: 8 / 5;
+  background: #eaf0e6;
+  border-bottom: 1px solid var(--line);
+}
+.project-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.project-image:focus-visible,
+.research-cover:focus-visible {
+  outline-offset: -4px;
+}
+.project-body .project-kicker {
+  font-size: 9px;
+  letter-spacing: 1px;
+  margin-bottom: 9px;
+}
+.project-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+.project-actions .subtle-link {
+  font-size: 11px;
+}
+.repository-directory {
+  margin-top: 30px;
+  border-block: 1px solid var(--line);
+}
+.repository-directory summary {
+  padding: 20px 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+}
+.repository-directory summary > span {
+  margin-left: 12px;
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 400;
+  white-space: nowrap;
+}
+.repository-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px 30px;
+  padding: 0 4px 24px;
+  list-style: none;
+}
+.repository-list a {
+  display: block;
+  padding-block: 8px;
+}
+.repository-list strong {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 13px;
+  font-weight: 600;
+}
+.repository-list strong > span {
+  margin-left: 4px;
+  color: var(--green);
+}
+.repository-list a > span {
+  display: block;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.65;
+}
+.repository-list a:hover strong {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+@media (max-width: 900px) {
+  .project-web {
+    grid-column: span 3;
+  }
+  .repository-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 680px) {
+  .repository-list {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
 }
 .project-compact {
   grid-column: span 3;
@@ -1952,17 +2045,11 @@ h4 {
   .project-cover > .micro-label {
     font-size: 6px;
   }
-  .cover-stat {
-    font-size: 50px;
-  }
   .cover-bottom {
     font-size: 6px;
     left: 20px;
     right: 20px;
     letter-spacing: 0.6px;
-  }
-  .flood-cover p {
-    font-size: 9px;
   }
   .city-illustration,
   .land-illustration {
@@ -2071,14 +2158,6 @@ h4 {
   }
   .brand-name {
     display: none;
-  }
-  .theme-switch button {
-    min-height: 32px;
-    padding-inline: 8px;
-  }
-  .theme-switch .icon {
-    width: 12px;
-    height: 12px;
   }
   .menu-toggle {
     font-size: 10px;
@@ -2257,13 +2336,6 @@ h4 {
   }
   .project-cover > .micro-label {
     font-size: 8px;
-  }
-  .cover-stat {
-    font-size: 61px;
-    margin-top: 15px;
-  }
-  .flood-cover p {
-    font-size: 10px;
   }
   .cover-bottom {
     font-size: 7px;
