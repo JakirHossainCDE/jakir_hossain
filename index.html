@@ -33,7 +33,7 @@
     <meta name="twitter:card" content="summary" />
     <link rel="icon" href="assets/icons/favicon.svg?v=20261015" type="image/svg+xml" />
     <script src="assets/theme.js"></script>
-    <link rel="stylesheet" href="assets/portfolio.css?v=20261015" />
+    <link rel="stylesheet" href="assets/portfolio.css?v=20261016" />
     <script src="assets/portfolio.js" defer></script>
     <script type="application/ld+json">
       {
@@ -311,19 +311,32 @@
             </div>
           </article>
           <article class="project project-card" data-category="research">
-            <a
-              class="project-cover research-cover"
-              href="assets/images/haor-flood-inundation-figure-4c.jpg"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="View the full flood-inundation map from Figure 4c of the Haor study"
-              ><img
-                src="assets/images/haor-flood-inundation-figure-4c.jpg"
-                width="479"
-                height="458"
-                loading="lazy"
-                alt="Original Sentinel-1 analysis map of the northeastern Haor region: yellow indicates flood inundation and blue indicates water bodies."
-            /></a>
+            <div class="project-cover research-cover flood-gallery">
+              <a
+                href="assets/images/flood-satellite-view-1.png"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Open the first satellite image at full size"
+                ><img
+                  src="assets/images/flood-satellite-view-1.png"
+                  width="312"
+                  height="533"
+                  loading="lazy"
+                  alt="Blue-toned satellite view of branching river channels and surrounding land, supplied by Md. Jakir Hossain"
+              /></a>
+              <a
+                href="assets/images/flood-satellite-view-2.png"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Open the second satellite image at full size"
+                ><img
+                  src="assets/images/flood-satellite-view-2.png"
+                  width="318"
+                  height="573"
+                  loading="lazy"
+                  alt="Blue-toned satellite view of a broad, winding river and its floodplain, supplied by Md. Jakir Hossain"
+              /></a>
+            </div>
             <div class="project-body">
               <h3>Understanding flash-flood impacts</h3>
               <p>
@@ -331,10 +344,8 @@
                 integrated mitigation planning in northeastern Bangladesh.
               </p>
               <p class="image-credit">
-                Fig. 4c · Hossain &amp; Mahmud (2026),
-                <a href="https://doi.org/10.1038/s41598-026-66558-2" target="_blank" rel="noopener noreferrer">Scientific Reports</a>.
-                Original map, unchanged ·
-                <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener noreferrer">CC BY-NC-ND 4.0</a>.
+                Satellite views supplied by Md. Jakir Hossain.
+                Select either image to view it at full size.
               </p>
               <div class="tags">
                 <span>Sentinel-1 SAR</span><span>Flood exposure</span>
@@ -353,20 +364,21 @@
             data-category="research applied"
           >
             <div class="project-cover urban-cover">
-              <span class="micro-label">URBAN ENVIRONMENTS / GERMANY</span
-              ><svg
-                viewBox="0 0 360 130"
-                class="city-illustration"
-                fill="none"
-                aria-hidden="true"
-              >
-                <g stroke="currentColor" stroke-width="1.5">
-                  <path
-                    d="M0 115h360M18 115V56h42v59m13 0V28h45v87m18 0V45h34v70m18 0V13h50v102m19 0V45h43v70m20 0V71h31v44M28 70h20m-20 13h20m-20 13h20M86 44h18m-18 14h18m-18 14h18m-18 14h18M199 29h28m-28 15h28m-28 15h28m-28 15h28m-28 15h28M265 61h26m-26 15h26m-26 15h26"
-                  />
-                  <circle cx="142" cy="23" r="15" />
-                </g></svg
-              ><span class="cover-bottom">DLR · EO4CAM · 2026</span>
+              <span class="micro-label">URBAN ENVIRONMENTS / GERMANY</span>
+              <a
+                class="urban-image"
+                href="assets/images/urban-thermal-explorer.png"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Open the Urban Thermal Explorer screenshot at full size"
+                ><img
+                  src="assets/images/urban-thermal-explorer.png"
+                  width="575"
+                  height="293"
+                  loading="lazy"
+                  alt="Urban Thermal Explorer in Google Earth Engine, with analysis controls, satellite imagery and a coloured temperature layer"
+              /></a>
+              <span class="cover-bottom">DLR · EO4CAM · 2026</span>
             </div>
             <div class="project-body">
               <h3>Urban heat & liveability</h3>

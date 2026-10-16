@@ -25,7 +25,7 @@ Then open http://localhost:8000. The homepage also opens directly from `index.ht
 
 ## Day and Night modes
 
-The header provides icon-only sun and moon controls, with accessible Day/Night labels, tooltips and 44 px touch targets. The initial theme follows the device preference; an explicit choice is remembered locally. Share a particular mode with `?theme=day` or `?theme=night` on any page. Theme selection runs before the stylesheet to avoid a flash of the wrong theme. Existing saved preferences remain compatible. The header and favicon use the `mj` monogram.
+The header provides compact icon-only sun and moon controls, with accessible Day/Night labels, tooltips, 15 px icons and 36 px buttons. The initial theme follows the device preference; an explicit choice is remembered locally. Share a particular mode with `?theme=day` or `?theme=night` on any page. Theme selection runs before the stylesheet to avoid a flash of the wrong theme. Existing saved preferences remain compatible. The header and favicon use the `mj` monogram.
 
 ## Projects
 
@@ -61,13 +61,15 @@ The portrait (`assets/images/jakir-hossain-graduation.jpg`) is an unchanged copy
 
 `Web/CECLID-Thesis-Website-main/CECLID-Thesis-Website-main/CECLID-Thesis-Website-main/assets/images/figures/final_dashboard_updated.png`
 
-The flood card uses the original embedded JPEG from **Figure 4(c)** of Hossain, M. J. & Mahmud, M. M. (2026), *Cloud-based geospatial analysis for flash flood assessment and integrated mitigation planning: experiences and findings from the northeastern Haor region flash flood 2022, Bangladesh*, Scientific Reports, [DOI: 10.1038/s41598-026-66558-2](https://doi.org/10.1038/s41598-026-66558-2). It was extracted without recompression or changes from page 6 of the publisher's [accepted manuscript PDF](https://www.nature.com/articles/s41598-026-66558-2_reference.pdf#page=6). The article was still labelled “Article in Press” when checked on 15 October 2026.
+The flood card displays two supplied satellite images side by side using HTML/CSS. `assets/images/flood-satellite-view-1.png` and `flood-satellite-view-2.png` are unchanged copies of **image(20261016-125445).png** and **image(20261016-125539).png**. The layout retains the complete images and opens each original at full size. They are not labelled as before/after observations or as figures from the linked article because that provenance was not supplied.
 
-`assets/images/haor-flood-inundation-figure-4c.jpg` shows the Sentinel-1-derived inundation extent. It replaces the former 57.09% cover statistic. The image is reproduced unchanged under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/), with author, source and licence credit beside the card. The complete map is displayed without cropping; selecting it opens the original image. The study credits ESA Sentinel-1 data processed in Google Earth Engine.
+The earlier `assets/images/haor-flood-inundation-figure-4c.jpg` remains in the repository but is no longer shown on the card. It is the unchanged Figure 4(c) image from Hossain, M. J. & Mahmud, M. M. (2026), *Cloud-based geospatial analysis for flash flood assessment and integrated mitigation planning: experiences and findings from the northeastern Haor region flash flood 2022, Bangladesh*, Scientific Reports, [DOI: 10.1038/s41598-026-66558-2](https://doi.org/10.1038/s41598-026-66558-2). It was extracted from page 6 of the publisher's [accepted manuscript PDF](https://www.nature.com/articles/s41598-026-66558-2_reference.pdf#page=6), under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). The study credits ESA Sentinel-1 data processed in Google Earth Engine.
+
+The urban heat card uses `assets/images/urban-thermal-explorer.png`, an unchanged copy of the supplied **image(20261016-125800).png**. The full Google Earth Engine screenshot, including its visible attribution, is retained and opens at full size when selected.
 
 `assets/images/ju-transport-routes.svg` is a static route-network illustration derived from the seven original paths and colours in [JU Transport's route dataset](https://github.com/JakirHossainCDE/ju_transport/blob/main/data/routes.json), using a Web Mercator projection. It is labelled as a reference network; its numbered points are route origins, not live bus positions. It is not an application screenshot.
 
-`assets/images/wex-weather-explorer.svg` is decorative vector artwork showing WEX's five indicator types. Its contour lines and weather symbols are illustrative; they do not represent observations, forecasts or geographic data. The urban and land illustrations are also decorative SVG line drawings, not research maps or analytical results.
+`assets/images/wex-weather-explorer.svg` is decorative vector artwork showing WEX's five indicator types. Its contour lines and weather symbols are illustrative; they do not represent observations, forecasts or geographic data. The land illustration is also a decorative SVG line drawing, not a research map or analytical result.
 
 Recent publication details were cross-checked with the publishers:
 
@@ -90,4 +92,4 @@ The 15 October update preserves the theme and navigation JavaScript, CV, portrai
 
 Commit the changes to the branch used by this repository's existing GitHub Pages configuration. No hosting migration or new deployment workflow is required. Keep `.nojekyll` in the published directory.
 
-Last content review: **15 October 2026**.
+Last content review: **16 October 2026**.

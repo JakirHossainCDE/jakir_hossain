@@ -346,9 +346,9 @@ h4 {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 44px;
-  min-height: 44px;
-  padding: 10px;
+  width: 36px;
+  min-height: 36px;
+  padding: 8px;
   border: 0;
   border-radius: 50px;
   background: transparent;
@@ -361,8 +361,8 @@ h4 {
   color: var(--paper);
 }
 .theme-switch .icon {
-  width: 18px;
-  height: 18px;
+  width: 15px;
+  height: 15px;
 }
 .menu-toggle {
   display: none;
@@ -722,6 +722,35 @@ h4 {
   border-bottom: 1px solid var(--line);
 }
 .research-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.project-cover.flood-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+}
+.flood-gallery > a {
+  display: block;
+  min-width: 0;
+  min-height: 0;
+}
+.flood-gallery > a:first-child img {
+  object-position: right center;
+}
+.flood-gallery > a:last-child img {
+  object-position: left center;
+}
+.flood-gallery > a:focus-visible {
+  outline-offset: -3px;
+}
+.urban-image {
+  position: absolute;
+  inset: 44px 12px 33px;
+  display: block;
+}
+.urban-image img {
   width: 100%;
   height: 100%;
   object-fit: contain;
