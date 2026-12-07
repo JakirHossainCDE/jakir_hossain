@@ -1,0 +1,217 @@
+return_period_years,annual_exceedance_pct,geography,class_code,class,area_km2,estimated_residents_2025
+10,10.0,Bangladesh,0,No mapped inundation,91815.3024,137602593.314
+10,10.0,Bangladesh,1,>0 to <1 m,16879.7373,17017887.062
+10,10.0,Bangladesh,2,1 to <2 m,13997.3169,10400774.806
+10,10.0,Bangladesh,3,2 to <4 m,8854.8501,5337228.312
+10,10.0,Bangladesh,4,4 to <8 m,1421.7389,868339.835
+10,10.0,Bangladesh,5,8 m or more,774.735,112908.441
+10,10.0,Bangladesh,6,Permanent water,6059.7979,2726885.113
+10,10.0,Bangladesh,7,Flagged depth area,418.6292,144590.582
+10,10.0,Barishal,0,No mapped inundation,6415.9846,5109265.58
+10,10.0,Barishal,1,>0 to <1 m,1008.9141,977840.804
+10,10.0,Barishal,2,1 to <2 m,1038.3544,992287.118
+10,10.0,Barishal,3,2 to <4 m,677.0232,490675.458
+10,10.0,Barishal,4,4 to <8 m,75.7504,38787.2
+10,10.0,Barishal,5,8 m or more,0.0,0.0
+10,10.0,Barishal,6,Permanent water,341.6003,121904.288
+10,10.0,Barishal,7,Flagged depth area,0.0,0.0
+10,10.0,Chattogram,0,No mapped inundation,24784.9852,26526608.944
+10,10.0,Chattogram,1,>0 to <1 m,1698.0403,2515578.473
+10,10.0,Chattogram,2,1 to <2 m,1560.8824,1863327.692
+10,10.0,Chattogram,3,2 to <4 m,1106.6136,885514.126
+10,10.0,Chattogram,4,4 to <8 m,144.0894,68599.563
+10,10.0,Chattogram,5,8 m or more,1.562,107.159
+10,10.0,Chattogram,6,Permanent water,821.5998,392213.491
+10,10.0,Chattogram,7,Flagged depth area,385.2291,99426.405
+10,10.0,Dhaka,0,No mapped inundation,11081.5808,38837160.114
+10,10.0,Dhaka,1,>0 to <1 m,3002.0924,4840162.821
+10,10.0,Dhaka,2,1 to <2 m,3127.9591,4158393.949
+10,10.0,Dhaka,3,2 to <4 m,2392.7734,2930590.232
+10,10.0,Dhaka,4,4 to <8 m,425.7154,602060.221
+10,10.0,Dhaka,5,8 m or more,105.8554,18400.841
+10,10.0,Dhaka,6,Permanent water,789.0779,506643.792
+10,10.0,Dhaka,7,Flagged depth area,0.0,0.0
+10,10.0,Khulna,0,No mapped inundation,16081.9502,14657767.457
+10,10.0,Khulna,1,>0 to <1 m,1759.8961,741740.972
+10,10.0,Khulna,2,1 to <2 m,1091.8696,204576.985
+10,10.0,Khulna,3,2 to <4 m,467.7456,65719.825
+10,10.0,Khulna,4,4 to <8 m,68.4289,16057.695
+10,10.0,Khulna,5,8 m or more,78.958,4511.352
+10,10.0,Khulna,6,Permanent water,1938.3045,868896.7
+10,10.0,Khulna,7,Flagged depth area,0.0,0.0
+10,10.0,Mymensingh,0,No mapped inundation,7120.1846,11235412.789
+10,10.0,Mymensingh,1,>0 to <1 m,1433.7328,1213792.218
+10,10.0,Mymensingh,2,1 to <2 m,1115.4484,411375.169
+10,10.0,Mymensingh,3,2 to <4 m,426.6858,91080.392
+10,10.0,Mymensingh,4,4 to <8 m,43.7923,6731.735
+10,10.0,Mymensingh,5,8 m or more,18.3307,1412.774
+10,10.0,Mymensingh,6,Permanent water,267.6655,200712.151
+10,10.0,Mymensingh,7,Flagged depth area,11.8292,19119.304
+10,10.0,Rajshahi,0,No mapped inundation,8967.6378,15666655.415
+10,10.0,Rajshahi,1,>0 to <1 m,3150.803,3199206.54
+10,10.0,Rajshahi,2,1 to <2 m,2760.4722,1547805.943
+10,10.0,Rajshahi,3,2 to <4 m,1946.8797,490802.187
+10,10.0,Rajshahi,4,4 to <8 m,307.4198,58086.531
+10,10.0,Rajshahi,5,8 m or more,407.1267,50720.031
+10,10.0,Rajshahi,6,Permanent water,975.0062,224423.422
+10,10.0,Rajshahi,7,Flagged depth area,3.8781,383.326
+10,10.0,Rangpur,0,No mapped inundation,11206.8756,14979109.796
+10,10.0,Rangpur,1,>0 to <1 m,2533.5158,2339612.855
+10,10.0,Rangpur,2,1 to <2 m,1314.1878,773353.882
+10,10.0,Rangpur,3,2 to <4 m,564.1654,232983.723
+10,10.0,Rangpur,4,4 to <8 m,225.8485,65746.985
+10,10.0,Rangpur,5,8 m or more,162.9023,37756.284
+10,10.0,Rangpur,6,Permanent water,560.5128,94510.034
+10,10.0,Rangpur,7,Flagged depth area,0.0,0.0
+10,10.0,Sylhet,0,No mapped inundation,6156.1037,10590613.219
+10,10.0,Sylhet,1,>0 to <1 m,2292.7428,1189952.379
+10,10.0,Sylhet,2,1 to <2 m,1988.143,449654.069
+10,10.0,Sylhet,3,2 to <4 m,1272.9633,149862.368
+10,10.0,Sylhet,4,4 to <8 m,130.6942,12269.904
+10,10.0,Sylhet,5,8 m or more,0.0,0.0
+10,10.0,Sylhet,6,Permanent water,366.0308,317581.236
+10,10.0,Sylhet,7,Flagged depth area,17.6928,25661.547
+100,1.0,Bangladesh,0,No mapped inundation,66173.0508,99882318.622
+100,1.0,Bangladesh,1,>0 to <1 m,15118.4646,23032800.517
+100,1.0,Bangladesh,2,1 to <2 m,17603.3259,20005341.593
+100,1.0,Bangladesh,3,2 to <4 m,26043.4067,23696347.451
+100,1.0,Bangladesh,4,4 to <8 m,7792.9706,4476049.748
+100,1.0,Bangladesh,5,8 m or more,1012.462,246873.84
+100,1.0,Bangladesh,6,Permanent water,6059.7979,2726885.113
+100,1.0,Bangladesh,7,Flagged depth area,418.6292,144590.582
+100,1.0,Barishal,0,No mapped inundation,2720.7289,1724143.683
+100,1.0,Barishal,1,>0 to <1 m,583.4742,817980.205
+100,1.0,Barishal,2,1 to <2 m,1338.7303,1373741.625
+100,1.0,Barishal,3,2 to <4 m,3769.9188,3267830.69
+100,1.0,Barishal,4,4 to <8 m,797.6979,423123.891
+100,1.0,Barishal,5,8 m or more,5.4766,2036.065
+100,1.0,Barishal,6,Permanent water,341.6003,121904.288
+100,1.0,Barishal,7,Flagged depth area,0.0,0.0
+100,1.0,Chattogram,0,No mapped inundation,21862.7423,21331550.367
+100,1.0,Chattogram,1,>0 to <1 m,1923.29,3750953.019
+100,1.0,Chattogram,2,1 to <2 m,1995.8335,2985550.163
+100,1.0,Chattogram,3,2 to <4 m,2825.7285,3346037.306
+100,1.0,Chattogram,4,4 to <8 m,670.4555,433086.876
+100,1.0,Chattogram,5,8 m or more,18.123,12558.225
+100,1.0,Chattogram,6,Permanent water,821.5998,392213.491
+100,1.0,Chattogram,7,Flagged depth area,385.2291,99426.405
+100,1.0,Dhaka,0,No mapped inundation,5795.0695,25406885.352
+100,1.0,Dhaka,1,>0 to <1 m,1310.996,5498569.551
+100,1.0,Dhaka,2,1 to <2 m,2835.5221,6782774.602
+100,1.0,Dhaka,3,2 to <4 m,6730.6788,10654432.825
+100,1.0,Dhaka,4,4 to <8 m,3308.4876,2942431.424
+100,1.0,Dhaka,5,8 m or more,155.2225,101674.423
+100,1.0,Dhaka,6,Permanent water,789.0779,506643.792
+100,1.0,Dhaka,7,Flagged depth area,0.0,0.0
+100,1.0,Khulna,0,No mapped inundation,11671.4217,11391357.476
+100,1.0,Khulna,1,>0 to <1 m,2465.0993,2240361.187
+100,1.0,Khulna,2,1 to <2 m,2508.6848,1325616.449
+100,1.0,Khulna,3,2 to <4 m,2555.3927,681421.96
+100,1.0,Khulna,4,4 to <8 m,255.4101,45570.187
+100,1.0,Khulna,5,8 m or more,92.8398,6047.027
+100,1.0,Khulna,6,Permanent water,1938.3045,868896.7
+100,1.0,Khulna,7,Flagged depth area,0.0,0.0
+100,1.0,Mymensingh,0,No mapped inundation,5203.7757,9156265.848
+100,1.0,Mymensingh,1,>0 to <1 m,1490.4354,1830926.948
+100,1.0,Mymensingh,2,1 to <2 m,1759.9745,1170641.575
+100,1.0,Mymensingh,3,2 to <4 m,1495.9574,749094.703
+100,1.0,Mymensingh,4,4 to <8 m,179.9145,49019.434
+100,1.0,Mymensingh,5,8 m or more,28.1171,3856.568
+100,1.0,Mymensingh,6,Permanent water,267.6655,200712.151
+100,1.0,Mymensingh,7,Flagged depth area,11.8292,19119.304
+100,1.0,Rajshahi,0,No mapped inundation,5050.3185,9280649.898
+100,1.0,Rajshahi,1,>0 to <1 m,2536.9815,4262368.215
+100,1.0,Rajshahi,2,1 to <2 m,2874.178,3775053.5
+100,1.0,Rajshahi,3,2 to <4 m,4865.2606,3273503.171
+100,1.0,Rajshahi,4,4 to <8 m,1721.3593,356751.233
+100,1.0,Rajshahi,5,8 m or more,492.2412,64950.63
+100,1.0,Rajshahi,6,Permanent water,975.0062,224423.422
+100,1.0,Rajshahi,7,Flagged depth area,3.8781,383.326
+100,1.0,Rangpur,0,No mapped inundation,9049.1473,12172461.702
+100,1.0,Rangpur,1,>0 to <1 m,2748.7718,2875362.915
+100,1.0,Rangpur,2,1 to <2 m,1830.9887,1732880.297
+100,1.0,Rangpur,3,2 to <4 m,1633.0478,1390152.878
+100,1.0,Rangpur,4,4 to <8 m,525.1136,201954.977
+100,1.0,Rangpur,5,8 m or more,220.4262,55750.758
+100,1.0,Rangpur,6,Permanent water,560.5128,94510.034
+100,1.0,Rangpur,7,Flagged depth area,0.0,0.0
+100,1.0,Sylhet,0,No mapped inundation,4819.8469,9419004.295
+100,1.0,Sylhet,1,>0 to <1 m,2059.4164,1756278.476
+100,1.0,Sylhet,2,1 to <2 m,2459.414,859083.381
+100,1.0,Sylhet,3,2 to <4 m,2167.422,333873.918
+100,1.0,Sylhet,4,4 to <8 m,334.5321,24111.725
+100,1.0,Sylhet,5,8 m or more,0.0155,0.144
+100,1.0,Sylhet,6,Permanent water,366.0308,317581.236
+100,1.0,Sylhet,7,Flagged depth area,17.6928,25661.547
+500,0.2,Bangladesh,0,No mapped inundation,56371.9328,82282938.016
+500,0.2,Bangladesh,1,>0 to <1 m,13558.8454,23452360.31
+500,0.2,Bangladesh,2,1 to <2 m,16626.0861,22888001.855
+500,0.2,Bangladesh,3,2 to <4 m,30709.1862,32481253.765
+500,0.2,Bangladesh,4,4 to <8 m,15212.9486,9917116.414
+500,0.2,Bangladesh,5,8 m or more,1264.6814,318061.41
+500,0.2,Bangladesh,6,Permanent water,6059.7979,2726885.113
+500,0.2,Bangladesh,7,Flagged depth area,418.6292,144590.582
+500,0.2,Barishal,0,No mapped inundation,1868.3085,795815.099
+500,0.2,Barishal,1,>0 to <1 m,326.2062,658660.011
+500,0.2,Barishal,2,1 to <2 m,831.865,1074572.555
+500,0.2,Barishal,3,2 to <4 m,4105.6695,3731318.932
+500,0.2,Barishal,4,4 to <8 m,2066.7096,1341223.01
+500,0.2,Barishal,5,8 m or more,17.2679,7266.552
+500,0.2,Barishal,6,Permanent water,341.6003,121904.288
+500,0.2,Barishal,7,Flagged depth area,0.0,0.0
+500,0.2,Chattogram,0,No mapped inundation,20183.3883,17514884.345
+500,0.2,Chattogram,1,>0 to <1 m,1709.6845,4060193.396
+500,0.2,Chattogram,2,1 to <2 m,2414.1177,4382322.45
+500,0.2,Chattogram,3,2 to <4 m,3580.9917,4843642.393
+500,0.2,Chattogram,4,4 to <8 m,1373.8051,1041066.72
+500,0.2,Chattogram,5,8 m or more,34.1855,17626.653
+500,0.2,Chattogram,6,Permanent water,821.5998,392213.491
+500,0.2,Chattogram,7,Flagged depth area,385.2291,99426.405
+500,0.2,Dhaka,0,No mapped inundation,5091.8789,21410788.917
+500,0.2,Dhaka,1,>0 to <1 m,847.4027,4756348.634
+500,0.2,Dhaka,2,1 to <2 m,1979.2773,6574972.908
+500,0.2,Dhaka,3,2 to <4 m,6576.9736,12863408.37
+500,0.2,Dhaka,4,4 to <8 m,5449.6052,5640622.146
+500,0.2,Dhaka,5,8 m or more,190.8387,140627.202
+500,0.2,Dhaka,6,Permanent water,789.0779,506643.792
+500,0.2,Dhaka,7,Flagged depth area,0.0,0.0
+500,0.2,Khulna,0,No mapped inundation,8984.2883,8399986.464
+500,0.2,Khulna,1,>0 to <1 m,2046.8833,2671920.718
+500,0.2,Khulna,2,1 to <2 m,2612.0862,2164005.844
+500,0.2,Khulna,3,2 to <4 m,4224.177,2077817.619
+500,0.2,Khulna,4,4 to <8 m,1580.0245,369019.376
+500,0.2,Khulna,5,8 m or more,101.3891,7624.266
+500,0.2,Khulna,6,Permanent water,1938.3045,868896.7
+500,0.2,Khulna,7,Flagged depth area,0.0,0.0
+500,0.2,Mymensingh,0,No mapped inundation,3992.7106,7515972.938
+500,0.2,Mymensingh,1,>0 to <1 m,1525.2534,2262948.722
+500,0.2,Mymensingh,2,1 to <2 m,1920.8503,1699456.593
+500,0.2,Mymensingh,3,2 to <4 m,2313.8273,1346647.058
+500,0.2,Mymensingh,4,4 to <8 m,368.7397,129965.094
+500,0.2,Mymensingh,5,8 m or more,36.7932,4814.671
+500,0.2,Mymensingh,6,Permanent water,267.6655,200712.151
+500,0.2,Mymensingh,7,Flagged depth area,11.8292,19119.304
+500,0.2,Rajshahi,0,No mapped inundation,3680.499,6873465.189
+500,0.2,Rajshahi,1,>0 to <1 m,2429.957,4044365.977
+500,0.2,Rajshahi,2,1 to <2 m,2489.7001,4082934.011
+500,0.2,Rajshahi,3,2 to <4 m,5305.1822,5039776.468
+500,0.2,Rajshahi,4,4 to <8 m,3006.3253,898926.855
+500,0.2,Rajshahi,5,8 m or more,628.6756,73808.147
+500,0.2,Rajshahi,6,Permanent water,975.0062,224423.422
+500,0.2,Rajshahi,7,Flagged depth area,3.8781,383.326
+500,0.2,Rangpur,0,No mapped inundation,8214.1138,10930941.416
+500,0.2,Rangpur,1,>0 to <1 m,2769.2178,3033741.732
+500,0.2,Rangpur,2,1 to <2 m,1880.3282,1815999.695
+500,0.2,Rangpur,3,2 to <4 m,1964.8129,2117426.328
+500,0.2,Rangpur,4,4 to <8 m,923.6466,464167.962
+500,0.2,Rangpur,5,8 m or more,255.3761,66286.392
+500,0.2,Rangpur,6,Permanent water,560.5128,94510.034
+500,0.2,Rangpur,7,Flagged depth area,0.0,0.0
+500,0.2,Sylhet,0,No mapped inundation,4356.7455,8841083.647
+500,0.2,Sylhet,1,>0 to <1 m,1904.2405,1964181.119
+500,0.2,Sylhet,2,1 to <2 m,2497.8612,1093737.798
+500,0.2,Sylhet,3,2 to <4 m,2637.552,461216.598
+500,0.2,Sylhet,4,4 to <8 m,444.0925,32125.25
+500,0.2,Sylhet,5,8 m or more,0.1553,7.527
+500,0.2,Sylhet,6,Permanent water,366.0308,317581.236
+500,0.2,Sylhet,7,Flagged depth area,17.6928,25661.547

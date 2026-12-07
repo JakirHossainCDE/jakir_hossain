@@ -1,0 +1,50 @@
+{
+  "ID192_N30_E80_RP10_depth.tif": {
+    "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/CEMS-GLOFAS/flood_hazard/RP10/ID192_N30_E80_RP10_depth.tif",
+    "sha256": "9585be3f41f6f3fb62a4d59b435787959cad5efdbd8099b05613515f7b702087"
+  },
+  "ID200_N30_E90_RP10_depth.tif": {
+    "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/CEMS-GLOFAS/flood_hazard/RP10/ID200_N30_E90_RP10_depth.tif",
+    "sha256": "cea37163052c1b935fd3a42273393a744732ef4ce25c78607b01f9c39525c542"
+  },
+  "ID192_N30_E80_RP100_depth.tif": {
+    "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/CEMS-GLOFAS/flood_hazard/RP100/ID192_N30_E80_RP100_depth.tif",
+    "sha256": "1469c8ce1f4c1a12da295289477b56f9f837235bd9e28999dd6bbc3a48bdd9ab"
+  },
+  "ID200_N30_E90_RP100_depth.tif": {
+    "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/CEMS-GLOFAS/flood_hazard/RP100/ID200_N30_E90_RP100_depth.tif",
+    "sha256": "645be20defabb61c7b3423c11ed28f053704057bb354f7d8eed0944e957ec0f2"
+  },
+  "ID192_N30_E80_RP500_depth.tif": {
+    "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/CEMS-GLOFAS/flood_hazard/RP500/ID192_N30_E80_RP500_depth.tif",
+    "sha256": "9ad6ecc2cdbb1a4b164c4db634222eaba7a52e6b9d9e0514e412f88349c7a80a"
+  },
+  "ID200_N30_E90_RP500_depth.tif": {
+    "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/CEMS-GLOFAS/flood_hazard/RP500/ID200_N30_E90_RP500_depth.tif",
+    "sha256": "ea6a293e7866e3609a3a8c6c449b68b75ffafec8fbbc64c6444e74726b386a8c"
+  },
+  "ID192_N30_E80_permanent_water.tif": {
+    "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/CEMS-GLOFAS/flood_hazard/Permanent_WaterBodies/ID192_N30_E80_permanent_water.tif",
+    "sha256": "7f7886aa3f5d120ecfd781d2dfa6523786335d8ecde10cffb6f3c45102a6100c"
+  },
+  "ID200_N30_E90_permanent_water.tif": {
+    "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/CEMS-GLOFAS/flood_hazard/Permanent_WaterBodies/ID200_N30_E90_permanent_water.tif",
+    "sha256": "73fcc269a0ace5f5d55a3c6f1191adee60b2e60aa99157a1809cafd05d966089"
+  },
+  "ID192_N30_E80_spurious_depth_areas.tif": {
+    "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/CEMS-GLOFAS/flood_hazard/Spurious_Depths/ID192_N30_E80_spurious_depth_areas.tif",
+    "sha256": "c85678dec8fe7056dcec713f59366f5c92c8571b24a1e8a8ba187484a533a2c1"
+  },
+  "ID200_N30_E90_spurious_depth_areas.tif": {
+    "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/CEMS-GLOFAS/flood_hazard/Spurious_Depths/ID200_N30_E90_spurious_depth_areas.tif",
+    "sha256": "a8acaaa357e8ec341cdc042a939da6bb7b8c26a14f559090a9777a5491454022"
+  },
+  "GHS_POP_E2025_GLOBE_R2023A_4326_3ss_V1_0_R7_C27.tif": {
+    "url": "https://s3.eu-central-1.amazonaws.com/eu-central-1.opendata.source.coop/wfp/jrc-ghsl-pop/r2023/GHS_POP_E2025_GLOBE_R2023A_4326_3ss_V1_0_R7_C27.tif",
+    "sha256": "8ecd2405a0745d1a26f9ec219816b8a6ccf361b6481451cda11723ee50180f06"
+  },
+  "GHS_POP_E2025_GLOBE_R2023A_4326_3ss_V1_0_R7_C28.tif": {
+    "url": "https://s3.eu-central-1.amazonaws.com/eu-central-1.opendata.source.coop/wfp/jrc-ghsl-pop/r2023/GHS_POP_E2025_GLOBE_R2023A_4326_3ss_V1_0_R7_C28.tif",
+    "sha256": "563e445adf7b12446197935c4a70699e661f5c5171a2afb7f76b5f75454c3e89"
+  }
+}
