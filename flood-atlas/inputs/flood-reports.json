@@ -1,0 +1,247 @@
+[
+  {
+    "year": 1929,
+    "id": "1929-30-Noakhali",
+    "title": "Hatiya and Noakhali floods, 1929\u201330",
+    "source": "Census of India, Bengal",
+    "url": "https://dspace.gipe.ac.in/xmlui/bitstream/handle/10973/18969/GIPE-016868.pdf",
+    "districts": [
+      "Noakhali"
+    ],
+    "impact": null
+  },
+  {
+    "year": 1954,
+    "id": "1954-Aug",
+    "title": "Dhaka monsoon inundation",
+    "source": "World Bank / BWDB",
+    "url": "https://documents1.worldbank.org/curated/en/765441468158725613/pdf/702660v20ESW0P0000BangladeshAnnexes.pdf",
+    "districts": [
+      "Dhaka"
+    ],
+    "impact": "Dhaka district inundated in August"
+  },
+  {
+    "year": 1955,
+    "id": "1955-Monsoon",
+    "title": "Buriganga and Dhaka floods",
+    "source": "World Bank",
+    "url": "https://documents1.worldbank.org/curated/en/765441468158725613/pdf/702660v20ESW0P0000BangladeshAnnexes.pdf",
+    "districts": [
+      "Dhaka"
+    ],
+    "impact": "Over 30% of Dhaka district flooded"
+  },
+  {
+    "year": 1962,
+    "id": "1962-Monsoon",
+    "title": "Two monsoon flood waves",
+    "source": "World Bank",
+    "url": "https://documents1.worldbank.org/curated/en/765441468158725613/pdf/702660v20ESW0P0000BangladeshAnnexes.pdf",
+    "districts": [],
+    "impact": "Crop and property damage reported"
+  },
+  {
+    "year": 1966,
+    "id": "1966-0047",
+    "title": "Dhaka and Sylhet floods",
+    "source": "World Bank",
+    "url": "https://documents1.worldbank.org/curated/en/765441468158725613/pdf/702660v20ESW0P0000BangladeshAnnexes.pdf",
+    "districts": [
+      "Dhaka",
+      "Sylhet"
+    ],
+    "impact": "About 1.2 million people affected"
+  },
+  {
+    "year": 1968,
+    "id": "1968-Sylhet",
+    "title": "Sylhet floods",
+    "source": "World Bank",
+    "url": "https://documents1.worldbank.org/curated/en/765441468158725613/pdf/702660v20ESW0P0000BangladeshAnnexes.pdf",
+    "districts": [
+      "Sylhet"
+    ],
+    "impact": "About 700,000 people affected"
+  },
+  {
+    "year": 1969,
+    "id": "1969-Chattogram",
+    "title": "Chattogram rainfall flooding",
+    "source": "World Bank",
+    "url": "https://documents1.worldbank.org/curated/en/765441468158725613/pdf/702660v20ESW0P0000BangladeshAnnexes.pdf",
+    "districts": [
+      "Chittagong"
+    ],
+    "impact": "Crops and property damaged"
+  },
+  {
+    "year": 1974,
+    "id": "1974-Monsoon",
+    "title": "National monsoon floods",
+    "source": "World Bank",
+    "url": "https://documents.worldbank.org/curated/en/716231468014361142/pdf/678450NWP0Box3000BDS28ClimateChange.pdf",
+    "districts": [
+      "Mymensingh"
+    ],
+    "impact": "About 30 million people affected nationally"
+  },
+  {
+    "year": 1984,
+    "id": "1984-Monsoon",
+    "title": "National monsoon floods",
+    "source": "BWDB / FFWC",
+    "url": "https://ffwc.gov.bd/app/reports/annual20",
+    "districts": [],
+    "impact": "28,200 km\u00b2 affected during the year"
+  },
+  {
+    "year": 1987,
+    "id": "1987-0132",
+    "title": "Monsoon floods",
+    "source": "World Bank / GDIS",
+    "url": "https://documents.worldbank.org/curated/en/716231468014361142/pdf/678450NWP0Box3000BDS28ClimateChange.pdf",
+    "districts": [],
+    "impact": "About 30 million people affected nationally"
+  },
+  {
+    "year": 1988,
+    "id": "1988-0294",
+    "title": "Ganges\u2013Brahmaputra\u2013Meghna floods",
+    "source": "World Bank / GDIS",
+    "url": "https://documents.worldbank.org/curated/en/716231468014361142/pdf/678450NWP0Box3000BDS28ClimateChange.pdf",
+    "districts": [],
+    "impact": "About 47 million people affected nationally"
+  },
+  {
+    "year": 1998,
+    "id": "1998-0203",
+    "title": "Prolonged monsoon floods",
+    "source": "World Bank / GDIS",
+    "url": "https://documents.worldbank.org/curated/en/716231468014361142/pdf/678450NWP0Box3000BDS28ClimateChange.pdf",
+    "districts": [],
+    "impact": "About 31 million people affected nationally"
+  },
+  {
+    "year": 2019,
+    "id": "2019-Jul",
+    "title": "Monsoon floods",
+    "source": "HCTT humanitarian response plan",
+    "url": "https://sheltercluster.s3.eu-central-1.amazonaws.com/public/HCTT%20HRP%20Monsoon%20Floods%20August%202019-April%202020_Final.pdf",
+    "districts": [
+      "Jamalpur",
+      "Kurigram",
+      "Gaibandha",
+      "Sylhet",
+      "Sirajganj",
+      "Tangail",
+      "Sunamganj"
+    ],
+    "impact": "About 7.6 million people affected nationally"
+  },
+  {
+    "year": 2020,
+    "id": "2020-Monsoon",
+    "title": "Prolonged monsoon floods",
+    "source": "United Nations Bangladesh",
+    "url": "https://bangladesh.un.org/en/96317-joint-statement-field-visit-flood-impacted-districts",
+    "districts": [],
+    "impact": "Over 5.4 million people directly affected"
+  },
+  {
+    "year": 2022,
+    "id": "2022-Jun",
+    "title": "Northeastern flash floods",
+    "source": "United Nations Bangladesh",
+    "url": "https://bangladesh.un.org/en/187390-severe-flash-floods-situation-update-2-22-june-2022",
+    "districts": [
+      "Sylhet",
+      "Sunamganj",
+      "Maulvibazar",
+      "Habiganj",
+      "Kishoreganj",
+      "Netrakona",
+      "Brahamanbaria",
+      "Mymensingh",
+      "Sherpur"
+    ],
+    "impact": "About 7.2 million people affected"
+  },
+  {
+    "year": 2023,
+    "id": "2023-Aug",
+    "title": "Chattogram Division flash floods",
+    "source": "United Nations Bangladesh",
+    "url": "https://bangladesh.un.org/en/248796-un-bangladesh-starts-implementing-cerf-funded-activities-flood-affected-areas-chattogram",
+    "districts": [
+      "Chittagong",
+      "Cox's Bazar",
+      "Rangamati",
+      "Bandarban"
+    ],
+    "impact": "About 1.3 million people affected"
+  },
+  {
+    "year": 2024,
+    "id": "2024-Jun",
+    "title": "Northeastern floods",
+    "source": "UN humanitarian response plan",
+    "url": "https://bangladesh.un.org/bn/node/279755",
+    "districts": [
+      "Sylhet",
+      "Sunamganj"
+    ],
+    "impact": "About 3.7 million people affected"
+  },
+  {
+    "year": 2024,
+    "id": "2024-Jul",
+    "title": "Jamuna basin monsoon floods",
+    "source": "UN humanitarian response plan",
+    "url": "https://bangladesh.un.org/bn/node/279755",
+    "districts": [],
+    "impact": "About 5.1 million people affected"
+  },
+  {
+    "year": 2024,
+    "id": "2024-Aug",
+    "title": "Eastern flash floods",
+    "source": "WHO / UN Bangladesh",
+    "url": "https://bangladesh.un.org/en/284374-rising-waters-rising-challenges-whos-response-severe-flooding-bangladesh",
+    "districts": [
+      "Feni",
+      "Noakhali",
+      "Lakshmipur",
+      "Comilla"
+    ],
+    "impact": "About 5.8 million people affected"
+  },
+  {
+    "year": 2025,
+    "id": "2025-Jul",
+    "title": "Fulgazi and Parshuram floods",
+    "source": "The Daily Star",
+    "url": "https://www.thedailystar.net/environment/weather/news/relentless-rain-triggers-flash-floods-feni-3935716",
+    "districts": [
+      "Feni"
+    ],
+    "impact": "At least 30 villages inundated"
+  },
+  {
+    "year": 2026,
+    "id": "2026-Jul",
+    "title": "Flash floods and landslides",
+    "source": "UN Bangladesh, SitRep 2",
+    "url": "https://bangladesh.un.org/en/319868-bangladesh-situation-report-2-flash-flood-and-landslides-23-july-2026",
+    "districts": [
+      "Chittagong",
+      "Cox's Bazar",
+      "Rangamati",
+      "Bandarban",
+      "Khagrachhari",
+      "Maulvibazar",
+      "Habiganj"
+    ],
+    "impact": "1,279,407 people affected across seven districts by both hazards"
+  }
+]

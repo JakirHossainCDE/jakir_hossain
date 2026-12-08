@@ -2,6 +2,8 @@
 const atlas = window.ATLAS;
 const $ = id => document.getElementById(id);
 const state = { period: 100, region: 0, threshold: 1 };
+const requestedPeriod=Number(new URLSearchParams(location.search).get('rp'));
+if ([10,100,500].includes(requestedPeriod))state.period=requestedPeriod;
 const names = ['Bangladesh', ...atlas.regions.features.map(f => f.properties.name)];
 const colors = ['#efeedd','#b6dce1','#80bbd0','#4b95b6','#2c668e','#153e64','#9bc6c4','#ac9b8c'];
 const shortClasses = ['No mapped flood','<1','1–<2','2–<4','4–<8','8+','Permanent water','Flagged'];
@@ -112,7 +114,10 @@ function total(values,from,to){return values.slice(from,to).reduce((a,b)=>a+b,0)
 function stats(id){
   const scenario=atlas.periods[state.period], a=scenario.area[id],p=scenario.people[id];
   const area=total(a,state.threshold,6),people=total(p,state.threshold,6);
-  return {area,people,share:100*area/total(a,0,6),popShare:100*people/total(p,0,8)};
+  const crop=total(window.CROP_HA[state.period][id],state.threshold,6);
+  const valid=$('yield').value!=='' && $('yield').validity.valid;
+  const cropLoss=valid ? crop*Number($('planted').value)*Number($('yield').value)*Number($('loss').value) : null;
+  return {area,people,crop,cropLoss,share:100*area/total(a,0,6),popShare:100*people/total(p,0,8)};
 }
 function chooseRegion(id){
   state.region=id;$('region').value=id;fit();refresh();
@@ -134,6 +139,9 @@ function refresh(){
   const s=stats(state.region);
   $('area').innerHTML=numeric.format(s.area)+' <em>km²</em>';
   $('people').textContent=compact.format(s.people);
+  $('crop-area').textContent=numeric.format(s.crop)+' ha';
+  $('crop-loss').textContent=s.cropLoss===null?'Enter a valid yield':compact.format(s.cropLoss)+' t';
+  $('loss-note').textContent='Paddy scenario · '+Number($('planted').value)*100+'% planted · '+$('yield').value+' t/ha · '+Number($('loss').value)*100+'% loss';
   $('area-share').textContent=s.share.toFixed(1)+'% of assessed area';
   $('people-share').textContent=s.popShare.toFixed(1)+'% of projected 2025 residents';
   $('summary-name').textContent=names[state.region]+' · exposure';
@@ -155,11 +163,12 @@ $('threshold').onchange=e=>{state.threshold=Number(e.target.value);refresh()};
 $('periods').onclick=e=>{const btn=e.target.closest('button');if(btn){state.period=Number(btn.dataset.p);refresh()}};
 $('rank').onchange=renderRanks;
 $('download').onclick=()=>{
-  const header=['geography','return_period_years','annual_exceedance_pct','minimum_depth','inundated_area_km2','assessed_area_share_pct','projected_exposed_residents_2025','population_share_pct'];
+  const header=['geography','return_period_years','annual_exceedance_pct','minimum_depth','inundated_area_km2','assessed_area_share_pct','projected_exposed_residents_2025','population_share_pct','cropland_ha','rice_planted_fraction','paddy_yield_t_ha','loss_fraction','potential_paddy_loss_t'];
   const ids=state.region?[state.region]:names.map((_,i)=>i);
-  const rows=ids.map(id=>{const s=stats(id);return [names[id],state.period,100/state.period,thresholds[state.threshold],s.area.toFixed(3),s.share.toFixed(3),Math.round(s.people),s.popShare.toFixed(3)]});
+  const rows=ids.map(id=>{const s=stats(id);return [names[id],state.period,100/state.period,thresholds[state.threshold],s.area.toFixed(3),s.share.toFixed(3),Math.round(s.people),s.popShare.toFixed(3),s.crop.toFixed(3),$('planted').value,$('yield').value,$('loss').value,s.cropLoss===null?'':s.cropLoss.toFixed(2)]});
   const url=URL.createObjectURL(new Blob(['\uFEFF'+[header,...rows].map(row=>row.join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'}));
   const link=document.createElement('a');link.href=url;link.download='flood-atlas-'+names[state.region]+'-rp'+state.period+'-depth'+[0,0,1,2,4,8][state.threshold]+'m.csv';link.click();setTimeout(()=>URL.revokeObjectURL(url),2000);
 };
+for(const id of ['planted','yield','loss'])$(id).oninput=refresh;
 for(const button of document.querySelectorAll('.method'))button.onclick=()=>$('notes').showModal();
 refresh();

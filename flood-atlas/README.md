@@ -1,8 +1,12 @@
-# Bangladesh Flood Atlas
+# Bangladesh Multi-Hazard Atlas
 
-An offline-capable interactive atlas of modelled river flooding in Bangladesh, inspired by Data Bandar’s hundred-year flood graphic. Compare 10-, 100- and 500-year return periods, filter depth, select any of the eight divisions, inspect a map point and download scenario statistics or a GIS raster.
+**[Open the dashboard](https://jakirhossaincde.github.io/jakir_hossain/flood-atlas/docs/index.html)** · **[Flood exposure and crop scenarios](https://jakirhossaincde.github.io/jakir_hossain/flood-atlas/docs/flood.html)**
 
-**[Open the live atlas](https://jakirhossaincde.github.io/jakir_hossain/flood-atlas/)**
+A national map of the supplied Disaster Risk Index for all 64 districts, flood depth, drought, riverbank erosion, cyclones, landslides, salinity, earthquakes and land cover. Switch between an offline basemap, a muted OSM/CARTO street map and Esri satellite imagery. Generalised river lines are optional.
+
+The archive windows span 5, 10, 25, 50 and 100 calendar years through 2026 (cutoff 8 December). They apply to flood event locations, tropical-system tracks and earthquake epicentres. The USGS refresh button can update the earthquake catalogue in the browser. The other layers are source-dated snapshots. JRC flood scenarios retain their own modelled return periods.
+
+The flood archive combines all 64 Bangladesh flood IDs in GDIS with separately documented reports, merging identified overlaps. Missing impacts and location gaps are explicit. The area and population scenario also calculates flooded cropland and potential one-harvest paddy loss from editable assumptions. See [multi-hazard methods and sources](MONITORING.md).
 
 ## Run or publish
 
@@ -14,7 +18,7 @@ To deploy the standalone project to GitHub Pages, push the contents of this fold
 
 | Path | Purpose |
 | --- | --- |
-| docs/index.html, style.css, app.js | Interactive atlas and display logic |
+| docs/flood.html, style.css, app.js | Interactive atlas and display logic |
 | docs/data/atlas.js | Division geometry, regional context, classified map overviews and numeric summaries |
 | docs/data/depth-class-summary.csv | 216 records covering three scenarios, nine geographies and eight classes |
 | docs/data/bangladesh-rp*-classes.tif | Analysis-grid depth classes in WGS 84, one GeoTIFF per scenario |
