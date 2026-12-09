@@ -1,0 +1,15 @@
+name: Verify Bangladesh district indicators
+on:
+  push:
+    branches: [atlas-district-validation]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python -m pip install openpyxl
+          curl --retry 2 -fLsS 'https://drmkc.jrc.ec.europa.eu/inform-index/Portals/0/InfoRM/2022/Subnational/Bangladesh/INFORM_Sub-national%20Risk%20Index%20for%20Bangladesh_%202022_Admin%20Level-2_V1.xlsx' -o /tmp/inform.xlsx
+          python flood-atlas/scripts/export_inform.py /tmp/inform.xlsx
