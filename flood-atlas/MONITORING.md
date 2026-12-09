@@ -1,18 +1,18 @@
-# Multi-hazard sources and interpretation
+# Bangladesh disaster monitoring data and methods
 
-Data snapshot through 8 December 2026. Data availability differs by layer. The five lookbacks use inclusive calendar years: 2022–2026, 2017–2026, 2002–2026, 1977–2026 and 1927–2026. The final year is partial. Static risk, land cover and modelled flood scenarios have no historical window. Online earthquake refresh queries the USGS FDSN catalogue and filters to Bangladesh. On failure it preserves the loaded records.
+## District indicators
 
-| Layer | Source and unit | Important interpretation |
-| --- | --- | --- |
-| Disaster Risk Index | User-supplied national graphic, digitised to 64 BBS/OCHA districts via geoBoundaries | Ordinal classes from very low to very high. No underlying scores, breakpoints or source year supplied. The poster describes the INFORM approach; this digitisation is not a verified official INFORM dataset. |
-| Drought, riverbank erosion, cyclone severity, landslide, salinity | Md. Jakir Hossain, *Between Flood and Cyclone: Living with Disasters in Bangladesh*, division severity chart | Transcribed index points. Display classes are 0, 1–3, 4–7, 8–12 and 13–20. Mymensingh has no independent chart row. These thematic layers represent comparative susceptibility, not locations of live incidents. |
-| Cyclone tracks | NOAA IBTrACS North Indian Ocean v4r01 | Unique non-spur tropical systems intersecting the national polygon. Includes tropical depressions. A track intersection does not establish a coastal landfall. Early tropical-system observations are incomplete. |
-| Earthquakes | USGS ComCat/FDSN, epicentres inside Bangladesh and magnitude ≥4 | Radius increases with magnitude. Depth and event link available in each popup. Shaking from epicentres abroad is outside scope. |
-| Flood locations | Rosvold & Buhaug, GDIS; historical gazetteers, World Bank, BWDB, UN and named relief reports | All GDIS rows identified as country Bangladesh and type flood, including historical ISO variants. Several locations can refer to one event. Centroids represent reported administrative units. Other reports use a point inside each named district. Repeated coordinates use a small spiral offset only on the map. Country-only reports have no dot. |
-| Flood scenarios | JRC GloFAS v2.1.2; projected residents from GHSL 2025 | See DATA.md. National flood extent represents pointwise return levels. |
-| Land cover and cropland | ESA WorldCover 2021 v200, original 10 m data | The 300 m overview is for display. Class 40 is binarised at source resolution and area-averaged onto the aligned hazard grid. NoData within source tiles contributes zero mapped crop. |
-| Rivers | Natural Earth 1:10m rivers and lake centre lines | Generalised context, clipped to Bangladesh and nearby headwaters. |
-| Basemaps | CARTO Positron with OpenStreetMap; Esri World Imagery; Natural Earth offline context | External tile providers require network access. Imagery dates vary. |
+The six hazard choropleths use the published 0–10 component values in the **INFORM District** sheet of the Bangladesh 2022 ADM2 workbook. The Government of Bangladesh and UN partners developed the model. We joined 64 source rows to 64 mapped districts using names and six explicit spelling aliases. The download includes district name, division, geocode and all six component scores. Map colours use five equal-width intervals (0–<2, 2–<4, 4–<6, 6–<8 and 8–10). Thresholds are display choices. The separate composite layer uses the supplied five-class graphic. [INFORM workbook and technical report](https://drmkc.jrc.ec.europa.eu/inform-index/INFORM-Subnational-Risk/Bangladesh)
+
+Flood combines riverine and flash flood in the workbook. All districts receive the national earthquake value of 9.2 because localized exposure was unavailable. Riverbank erosion contains 33 numeric scores and 31 nonnumeric entries marked x in the source. Those entries have grey fill and empty CSV cells. Numeric zero retains its published value.
+
+## Map layers
+
+- The eight headquarters points use GeoNames Bangladesh PPLA and PPLC city locations. Each popup links to its gazetteer entry. Coordinates represent the city, rather than a particular government building. [GeoNames country files, CC BY 4.0](https://download.geonames.org/export/dump/)
+- USGS earthquake observations have epicentres inside Bangladesh and magnitude of at least four. The bundled snapshot runs through 8 December 2026. A refresh queries USGS through the current date. [USGS catalogue](https://earthquake.usgs.gov/fdsnws/event/1/)
+- Historical drought and landslide locations come from GDIS (1960–2018). Lookback windows count inclusive calendar years and may extend beyond source coverage. GDIS points represent named administrative locations. [GDIS, Rosvold & Buhaug, CC BY 4.0](https://doi.org/10.7910/DVN/7UW1YK)
+- Land cover, cropland and river context use ESA WorldCover 2021 v200 and Natural Earth. The default local basemap is bundled. Esri World Imagery streams online. [WorldCover, CC BY 4.0](https://doi.org/10.5281/zenodo.7254221) · [Natural Earth](https://www.naturalearthdata.com/) · [Esri](https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer)
+- The separate JRC flood explorer maps modelled water depth and summarises population and cropland exposure by division. Its return periods are independent of historical windows. [Flood methods](DATA.md)
 
 ## District risk transcription
 
@@ -24,12 +24,4 @@ For the selected return period, division and minimum flood depth, sum crop-fract
 
 ## Rebuild
 
-Run the existing flood-data workflow first. Install SciPy in the same GDAL/NumPy/Pillow Python environment. Run `python scripts/build_cropland.py` and `python scripts/build_monitor.py`. Each accepts `--cache PATH`. The latter downloads base datasets and calls digitize_risk.py. Original archive URLs are embedded in the script. Provider updates can revise historical records. The repository bundles the published outputs. Each supplemental flood row and its source URL is in inputs/flood-reports.json. Reported event totals apply to their stated scopes; summing local markers multiplies counts. Source coverage is uneven, particularly before 1960, and a missing record does not imply a flood-free period.
-
-## Credits and access
-
-- [GDIS, Rosvold & Buhaug](https://doi.org/10.7910/DVN/7UW1YK), CC BY 4.0. Selected Bangladesh observations, regrouped by disaster ID.
-- [NOAA NCEI IBTrACS](https://www.ncei.noaa.gov/products/international-best-track-archive), Knapp et al.; North Indian Ocean v4r01. [USGS earthquake catalogue](https://earthquake.usgs.gov/fdsnws/event/1/).
-- [ESA WorldCover 2021 v200](https://doi.org/10.5281/zenodo.7254221), © ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021), CC BY 4.0. Map resampled, crop fraction overlaid and summarised.
-- [FAOSTAT crop and livestock products](https://www.fao.org/faostat/en/#data/QCL), rice (paddy), Bangladesh, 2024; [published yield cross-check](https://husfarm.com/production/rice/bangladesh/).
-- [Natural Earth](https://www.naturalearthdata.com/), public domain. [OSM attribution](https://www.openstreetmap.org/copyright), [CARTO attribution](https://carto.com/attributions), [Esri World Imagery](https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer).
+Download the Bangladesh 2022 Admin Level 2 Excel file from INFORM. With openpyxl installed, run `python scripts/build_district_indicators.py /path/to/workbook.xlsx`. This validates the district join, preserves missing values and writes both browser and CSV data. The bundled district geometry and river network can be regenerated with `python scripts/build_monitor.py` in the documented GDAL environment with SciPy. Run `python scripts/build_cropland.py` after the original flood workflow to regenerate agricultural outputs.

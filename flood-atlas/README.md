@@ -1,12 +1,10 @@
-# Bangladesh Multi-Hazard Atlas
+# Bangladesh Disaster Monitoring Platform
 
 **[Open the dashboard](https://jakirhossaincde.github.io/jakir_hossain/flood-atlas/docs/index.html)** · **[Flood exposure and crop scenarios](https://jakirhossaincde.github.io/jakir_hossain/flood-atlas/docs/flood.html)**
 
-A national map of the supplied Disaster Risk Index for all 64 districts, flood depth, drought, riverbank erosion, cyclones, landslides, salinity, earthquakes and land cover. Switch between an offline basemap, a muted OSM/CARTO street map and Esri satellite imagery. Generalised river lines are optional.
+Explore Bangladesh’s 64 districts using the supplied five-class Disaster Risk Index and six published INFORM Bangladesh 2022 components for flood, drought, riverbank erosion, landslide, salinity and earthquake. Select a district by map or name. Eight labelled points locate the division headquarters cities. Both maps offer the offline atlas, Esri satellite imagery and optional rivers.
 
-The archive windows span 5, 10, 25, 50 and 100 calendar years through 2026 (cutoff 8 December). They apply to flood event locations, tropical-system tracks and earthquake epicentres. The USGS refresh button can update the earthquake catalogue in the browser. The other layers are source-dated snapshots. JRC flood scenarios retain their own modelled return periods.
-
-The flood archive combines all 64 Bangladesh flood IDs in GDIS with separately documented reports, merging identified overlaps. Missing impacts and location gaps are explicit. The area and population scenario also calculates flooded cropland and potential one-harvest paddy loss from editable assumptions. See [multi-hazard methods and sources](MONITORING.md).
+Recorded earthquake, drought and landslide views have 5-, 10-, 25-, 50- and 100-year filters. The separate flood scenario explorer retains JRC water depths, population and cropland exposure, editable paddy-loss assumptions and division-level comparison. [Methods and data coverage](MONITORING.md) · [Download district scores](docs/data/district-indicators.csv).
 
 ## Run or publish
 

@@ -24,8 +24,6 @@ for(let x=84;x<=97;x+=2) L.polyline([[17,x],[30,x]],{pane:'grid',interactive:fal
 for(let y=18;y<=30;y+=2) L.polyline([[y,83],[y,99]],{pane:'grid',interactive:false,color:'#8b9b8e',opacity:.23,weight:1,dashArray:'2 5'}).addTo(map);
 L.control.scale({position:'bottomleft',imperial:false,maxWidth:70}).addTo(map);
 const places = [
-  ['Dhaka',23.81,90.41,'place'],['Rangpur',25.75,89.25,'place'],['Sylhet',24.89,91.87,'place'],
-  ['Khulna',22.82,89.54,'place'],['Chattogram',22.36,91.81,'place'],['Rajshahi',24.37,88.60,'place'],
   ['Jamuna',24.92,89.63,'water-label'],['Padma',23.36,90.08,'water-label'],['Bay of Bengal',20.85,89.15,'water-label sea'],
   ['INDIA',25.0,87.48,'context-label'],['INDIA',24.1,92.9,'context-label'],['MYANMAR',21.3,93.15,'context-label']
 ];
