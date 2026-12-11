@@ -1,7 +1,7 @@
 import {env} from 'cloudflare:workers'
-const respond=(o:any,status=200)=>Response.json(o,{status,headers:{'Cache-Control':'no-store'}})
+const respond=(o:any,status=200)=>Response.json(o,{status,headers:{'Cache-Control':'no-store','Access-Control-Allow-Origin':'https://jakirhossaincde.github.io'}})
 export async function POST(req:Request){
- if(!req.headers.get('content-type')?.includes('application/json'))return respond({},400)
+ if(!req.headers.get('content-type')?.includes('application/json') && !(req.headers.get('origin')==='https://jakirhossaincde.github.io'&&req.headers.get('content-type')?.includes('text/plain')))return respond({},400)
  const body=await req.json() as any
  const db=(env as any).DB,r=Number(new URL(req.url).searchParams.get('round')),q=(s:string,...args:any[])=>db.prepare(s).bind(...args)
  if(!Number.isInteger(r)||r<1||r>100)return respond({},400)
