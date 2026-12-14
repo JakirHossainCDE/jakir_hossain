@@ -17,3 +17,13 @@
     grid-template-rows: repeat(2, minmax(0, 1fr));
   }
 }
+
+.form:has(> .host) {
+  row-gap: 6px;
+}
+.form:has(> .host) > .intro {
+  margin-top: auto;
+  font-size: clamp(20px, 1.35vw, 23px);
+  font-weight: 700;
+  line-height: 1.2;
+}
