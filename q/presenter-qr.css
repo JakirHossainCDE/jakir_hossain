@@ -1,0 +1,10 @@
+/* Give the presenter QR code more room on a shared screen. */
+.host .qr img {
+  width: min(25vw, 37vh, 360px);
+  max-width: 100%;
+  height: auto;
+}
+.host .qr { max-width: 100%; }
+@media (max-width: 760px) {
+  .host .qr img { width: 52vw; }
+}
