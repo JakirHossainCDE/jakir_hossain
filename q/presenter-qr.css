@@ -8,3 +8,12 @@
 @media (max-width: 760px) {
   .host .qr img { width: 49vw; }
 }
+
+/* Stretch both presenter panels to the same grid row on wide screens. */
+@media (min-width: 921px) and (min-aspect-ratio: 11/10) {
+  .layout:has(.host) > .photos {
+    max-height: none;
+    align-self: stretch;
+    grid-template-rows: repeat(2, minmax(0, 1fr));
+  }
+}
