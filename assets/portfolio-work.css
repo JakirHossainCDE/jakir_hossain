@@ -1,25 +1,50 @@
-/* FAO work, cartographic portfolio and earlier theses. Match the site's two themes. */
+/* Compact FAO overview. Full role descriptions remain in the experience timeline. */
 .fao-focus {
-  border: 1px solid var(--line); background: var(--surface);
-  border-radius: 12px; margin: 0 0 2.75rem; overflow: hidden;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  border-radius: 9px;
+  margin-bottom: 32px;
+  overflow: hidden;
 }
-.fao-focus-header { padding: clamp(20px,4vw,36px); background: var(--tint); display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
-.fao-focus-header h3 { font: 400 clamp(27px,3vw,42px)/1.16 var(--serif); max-width: 720px; margin: .4rem 0 .75rem; }
-.fao-focus-header h3 em { color:var(--green); }
-.fao-focus-header p:not(.eyebrow) { color: var(--muted); font-size: .94rem; max-width: 670px; }
-.fao-roles { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); }
-.fao-role { padding: clamp(20px,3vw,32px); min-width: 0; }
+.fao-focus-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  padding: 16px clamp(18px, 2.2vw, 26px);
+  background: var(--tint);
+}
+.fao-focus-header h3 { font: 400 clamp(22px, 2.1vw, 28px)/1.2 var(--serif); }
+.fao-unit { font-size: 13px; color: var(--muted); }
+.fao-unit:hover { text-decoration: underline; text-underline-offset: 3px; }
+.fao-links { display: flex; flex-wrap: wrap; gap: 2px 22px; }
+.fao-links .text-link { font-size: 12px; }
+.fao-roles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.fao-role { padding: 19px clamp(18px, 2.2vw, 26px) 22px; min-width: 0; }
 .fao-role + .fao-role { border-left: 1px solid var(--line); }
-.fao-role .micro-label { display:flex; gap: 10px; align-items:center; flex-wrap:wrap; color:var(--green); }
-.fao-role h4 { font: 400 clamp(22px,2.4vw,28px)/1.25 var(--serif); margin: 12px 0; }
-.fao-role > p:not(.micro-label), .fao-role li { font-size: .95rem; line-height: 1.65; }
-.fao-role > p:not(.micro-label) { color:var(--muted); }
-.fao-role ul { padding-left: 1.2em; margin: 1.05rem 0 1.35rem; }
-.fao-role li + li { margin-top: .65rem; }
+.fao-role .micro-label { display: flex; min-height: 21px; gap: 10px; align-items: center; flex-wrap: wrap; color: var(--green); }
+.fao-role .tag { padding: 3px 7px; }
+.fao-role h4 { font: 400 clamp(20px, 1.72vw, 24px)/1.25 var(--serif); margin: 7px 0 11px; }
+.fao-role ul { padding-left: 1.1em; color: var(--muted); font-size: 14px; line-height: 1.55; }
+.fao-role li + li { margin-top: 4px; }
 .fao-role li::marker { color: var(--green); }
-.fao-focus-footer { display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; border-top: 1px solid var(--line); padding: 18px clamp(20px,3vw,32px); }
+#mein-salzburg .project-image img { object-fit: cover; object-position: 54% center; }
+.project-repository .project-body { padding-block: 20px 16px; }
+.project-repository .project-body h3 { margin-bottom: 8px; }
+.project-repository .project-body p:not(.project-kicker) { margin-bottom: 12px; }
+.project-repository .text-link { margin-top: auto; }
+#work .repository-directory { margin-top: 24px; }
+#work .repository-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (min-width: 681px) and (max-width: 900px) {
+  #projects .project-card { grid-column: span 3; }
+}
+@media (max-width: 680px) {
+  #work .repository-list { grid-template-columns: 1fr; }
+}
 .cartography-section { margin: 4rem 0 3rem; padding-top: 2rem; border-top: 1px solid var(--line); }
 .cartography-heading { margin-bottom: 1.6rem; }
+.cartography-heading h2 { overflow-wrap: anywhere; }
 .cartography-grid { display:grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 18px; }
 .cartography-card { margin:0; border: 1px solid var(--line); border-radius: 9px; overflow:hidden; background:var(--surface); min-width: 0; }
 .cartography-image { display:flex; align-items:center; justify-content:center; aspect-ratio: 4/3; background:var(--soft); position:relative; padding: 9px; }
@@ -43,7 +68,14 @@
   .fao-role + .fao-role { border-left:0; border-top:1px solid var(--line); }
 }
 @media(max-width:520px) {
-  .cartography-grid { grid-template-columns:1fr; }
+  .cartography-grid { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 16px 10px; }
+  .cartography-card:not(.demographic-map) { grid-column: 1 / -1; }
+  .demographic-map .cartography-image { padding: 4px; }
+  .demographic-map figcaption { padding: 10px; }
+  .demographic-map figcaption .micro-label { display: none; }
+  .demographic-map h3 { font-size: clamp(15px, 4vw, 18px); overflow-wrap: anywhere; }
+  .demographic-map figcaption > p:last-child { font-size: 12px; }
+  .demographic-map .cartography-image > span { width: 20px; height: 20px; right: 4px; bottom: 4px; font-size: 13px; }
   .cartography-section { margin-top:2.5rem; }
   .fao-focus-header { align-items:flex-start; }
 }
