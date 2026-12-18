@@ -34,6 +34,7 @@
     <link rel="icon" href="assets/icons/favicon.svg?v=20261015" type="image/svg+xml" />
     <script src="assets/theme.js"></script>
     <link rel="stylesheet" href="assets/portfolio.css?v=20261016" />
+    <link rel="stylesheet" href="assets/portfolio-work.css?v=20261218" />
     <script src="assets/portfolio.js" defer></script>
     <script type="application/ld+json">
       {
@@ -174,8 +175,8 @@
           <div class="current-role">
             <span class="status-dot" aria-hidden="true"></span>
             <div>
-              <span class="micro-label" id="role-period">JUL – DEC 2026</span>
-            <strong id="role-name">Geospatial Applications Intern</strong>
+              <span class="micro-label" id="role-period">INCOMING · JAN – APR 2027</span>
+            <strong id="role-name">Geospatial and Remote Sensing Specialist</strong>
             <span>FAO · Land and Water Division · Rome</span>
             </div>
             <span class="role-mark" aria-hidden="true">↗</span>
@@ -205,9 +206,50 @@
             </h2>
           </div>
           <p class="section-intro">
-            A selection of research, applied geospatial work, and interactive
-            tools.
+            My work at FAO headquarters, alongside research, interactive tools and cartographic design.
           </p>
+        </div>
+        <div class="fao-focus" id="fao-work" aria-labelledby="fao-work-title">
+          <div class="fao-focus-header">
+            <div>
+              <p class="eyebrow">FAO headquarters · Rome, Italy</p>
+              <h3 id="fao-work-title">Earth observation for sustainable <em>food systems.</em></h3>
+              <p>Geospatial Unit · Land and Water Division (NSL), Food and Agriculture Organization of the United Nations</p>
+            </div>
+            <a class="text-link" href="#fao-experience">Professional experience <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="fao-roles">
+            <article class="fao-role">
+              <p class="micro-label">JAN – APR 2027 <span class="tag tag-accent" id="work-appointment-label">INCOMING</span></p>
+              <h4>Geospatial and Remote Sensing Specialist</h4>
+              <p>Building on my internship, my consultancy will support the GEF Food Systems Integrated Program (FSIP), co-led by FAO and IFAD, and ongoing country projects.</p>
+              <ul>
+                <li><strong>GEF FSIP.</strong> Coordinate country engagement, review monitoring frameworks and indicator needs, support dataset selection, maintain geospatial resources and metadata on the Agro-Informatics Platform, and document requests and follow-up actions.</li>
+                <li><strong>Syrian Arab Republic.</strong> Continue a geospatial multi-criteria framework to identify priority agricultural areas for humanitarian mine clearance and agricultural recovery.</li>
+                <li><strong>Yemen.</strong> Support dashboard design, development and spatial analysis for the integrated geospatial framework in support of the agricultural sector and the Food Security Response and Resilience Project (FSRRP), using satellite and very-high-resolution aerial imagery.</li>
+                <li><strong>GeoAI for agriculture.</strong> Implement a deep learning workflow using multi-temporal Sentinel-2 imagery and multi-task segmentation of field extent, boundaries and distance transforms to delineate agricultural parcels across Yemen.</li>
+                <li><strong>Radar remote sensing.</strong> Analyse conflict-related surface deformation and use Damage Proxy Mapping (DPM) to identify potential damage in Syria and Bangladesh.</li>
+              </ul>
+              <div class="tags"><span>GEF FSIP</span><span>Country coordination</span><span>GeoAI</span><span>SAR</span></div>
+            </article>
+            <article class="fao-role">
+              <p class="micro-label">JUL – DEC 2026</p>
+              <h4>Geospatial Applications Intern</h4>
+              <p>Applied remote sensing, GIS and spatial data management to agricultural monitoring, land and water assessment and humanitarian recovery.</p>
+              <ul>
+                <li>Supported agricultural-land characterisation, training-data collection, agro-ecological zoning and validation.</li>
+                <li>Mapped irrigation schemes, water-management infrastructure and spatial indicators, and supported crop-type mapping and agricultural monitoring in Syria and Sudan.</li>
+                <li>Analysed crop production, population exposure to extreme weather and agricultural vulnerability to explosive remnants of war; contributed to hotspot mapping and technical reporting for mine action.</li>
+                <li>Contributed to Syria’s agricultural mine-clearance prioritisation framework and Yemen’s agricultural geospatial and food-security dashboard work.</li>
+                <li>Maintained agricultural monitoring databases and queries using Microsoft Access, MySQL and GIS; prepared metadata and symbology for the Hand-in-Hand and Agro-Informatics platforms.</li>
+                <li>Harmonised crop-yield, extent and production data; supported concept notes, coordination meetings, training and workshops.</li>
+                <li>Contributed to olive-parcel delineation in the West Bank using native 10 m and super-resolved 2.5 m Sentinel-2 imagery, object-based segmentation and vector-data preparation.</li>
+                <li>Supported vectorisation and harmonisation of historical geological and soil maps using segmentation, classification, topology cleaning and geodatabase preparation.</li>
+              </ul>
+              <div class="tags"><span>Earth observation</span><span>Land &amp; water</span><span>Geodatabases</span><span>Sentinel-2</span></div>
+            </article>
+          </div>
+          <div class="fao-focus-footer"><a class="text-link" href="https://www.fao.org/geospatial/en" target="_blank" rel="noopener noreferrer">FAO Geospatial Unit ↗</a><a class="text-link" href="#geovisualization">Intuitive Geovisualization ↓</a></div>
         </div>
         <div class="filter-bar" aria-label="Filter projects" hidden>
           <button
@@ -216,7 +258,7 @@
             data-filter="all"
             aria-pressed="true"
           >
-            All work <span>7</span></button
+            All work <span>6</span></button
           ><button
             type="button"
             class="filter-button"
@@ -394,38 +436,6 @@
               ></a>
             </div>
           </article>
-          <article class="project project-card" data-category="applied">
-            <div class="project-cover land-cover">
-              <span class="micro-label">LAND & WATER / FAO</span
-              ><svg
-                viewBox="0 0 360 130"
-                class="land-illustration"
-                fill="none"
-                aria-hidden="true"
-              >
-                <g stroke="currentColor" stroke-width="1.5">
-                  <path
-                    d="m20 85 75-39 95 10 62-40 90 42-63 45-85-9-59 30Zm75-39 40 78m55-68 4 38m58-78 27 87M56 66l91 12 90-48M40 76l86 14 113-45M116 53l10 26m18-24 8 23m19-21 6 21m28-30 15 47m12-65 24 70M155 113l42-33 121-11M166 103l33-27 131-14"
-                  />
-                </g></svg
-              ><span class="cover-bottom"
-                >GEOSPATIAL APPLICATIONS · 2026–2027</span
-              >
-            </div>
-            <div class="project-body">
-              <h3>Land, water & agricultural monitoring</h3>
-              <p>
-                At FAO, I map irrigation infrastructure and crop patterns in Syria and Sudan and use Sentinel-2 imagery to trace olive parcels in the West Bank.
-              </p>
-              <div class="tags">
-                <span>Sentinel-2</span><span>Agriculture</span>
-              </div>
-              <a class="text-link" href="#fao-experience"
-                >Explore my contribution
-                <svg class="icon"><use href="#arrow" /></svg
-              ></a>
-            </div>
-          </article>
           <article class="project project-card project-web" data-category="web">
             <a
               class="project-image"
@@ -516,6 +526,119 @@
             </div>
           </article>
         </div>
+        <section class="cartography-section" id="geovisualization" aria-labelledby="cartography-title">
+          <div class="section-heading cartography-heading">
+            <div><p class="eyebrow">Cartographic portfolio</p><h2 id="cartography-title">Intuitive <em>Geovisualization.</em></h2></div>
+            <p class="section-intro">Thematic maps, cartograms, infographics and topographic designs. Select a map to inspect its details.</p>
+          </div>
+          <div class="cartography-grid">
+            <figure class="cartography-card">
+              <a class="cartography-image" href="assets/cartography/01.webp" target="_blank" rel="noopener noreferrer" aria-label="View Between Flood and Cyclone, Living with Disasters in Bangladesh">
+                <img src="assets/cartography/01.webp" width="1269" height="1800" alt="Between Flood and Cyclone — Living with Disasters in Bangladesh" loading="lazy" decoding="async">
+                <span aria-hidden="true">↗</span>
+              </a>
+              <figcaption><p class="micro-label">Disaster &amp; environment</p><h3>Between Flood and Cyclone</h3><p>Living with Disasters in Bangladesh</p></figcaption>
+            </figure>
+            <figure class="cartography-card">
+              <a class="cartography-image" href="assets/cartography/02.webp" target="_blank" rel="noopener noreferrer" aria-label="View Tourist Potential of Balkan Countries, Bivariate hexagonal mapping of attractions and infrastructure">
+                <img src="assets/cartography/02.webp" width="1272" height="1800" alt="Tourist Potential of Balkan Countries — Bivariate hexagonal mapping of attractions and infrastructure" loading="lazy" decoding="async">
+                <span aria-hidden="true">↗</span>
+              </a>
+              <figcaption><p class="micro-label">Thematic cartography</p><h3>Tourist Potential of Balkan Countries</h3><p>Bivariate hexagonal mapping of attractions and infrastructure</p></figcaption>
+            </figure>
+            <figure class="cartography-card">
+              <a class="cartography-image" href="assets/cartography/03.webp" target="_blank" rel="noopener noreferrer" aria-label="View Population Density and Migration Patterns, Czechia · 2023">
+                <img src="assets/cartography/03.webp" width="1754" height="1241" alt="Population Density and Migration Patterns — Czechia · 2023" loading="lazy" decoding="async">
+                <span aria-hidden="true">↗</span>
+              </a>
+              <figcaption><p class="micro-label">Thematic cartography</p><h3>Population Density and Migration Patterns</h3><p>Czechia · 2023</p></figcaption>
+            </figure>
+            <figure class="cartography-card">
+              <a class="cartography-image" href="assets/cartography/04.webp" target="_blank" rel="noopener noreferrer" aria-label="View Vintage Map of Czechia, Historical-style cartographic design">
+                <img src="assets/cartography/04.webp" width="1650" height="1275" alt="Vintage Map of Czechia — Historical-style cartographic design" loading="lazy" decoding="async">
+                <span aria-hidden="true">↗</span>
+              </a>
+              <figcaption><p class="micro-label">Cartographic design</p><h3>Vintage Map of Czechia</h3><p>Historical-style cartographic design</p></figcaption>
+            </figure>
+            <figure class="cartography-card">
+              <a class="cartography-image" href="assets/cartography/05.webp" target="_blank" rel="noopener noreferrer" aria-label="View Internet Links Against Population Density, Moravian-Silesian Region, Czechia">
+                <img src="assets/cartography/05.webp" width="1800" height="1390" alt="Internet Links Against Population Density — Moravian-Silesian Region, Czechia" loading="lazy" decoding="async">
+                <span aria-hidden="true">↗</span>
+              </a>
+              <figcaption><p class="micro-label">Thematic cartography</p><h3>Internet Links Against Population Density</h3><p>Moravian-Silesian Region, Czechia</p></figcaption>
+            </figure>
+            <figure class="cartography-card">
+              <a class="cartography-image" href="assets/cartography/06.webp" target="_blank" rel="noopener noreferrer" aria-label="View Transportation Map of Czechia, Airports, roads and railways">
+                <img src="assets/cartography/06.webp" width="1800" height="1272" alt="Transportation Map of Czechia — Airports, roads and railways" loading="lazy" decoding="async">
+                <span aria-hidden="true">↗</span>
+              </a>
+              <figcaption><p class="micro-label">Transport &amp; navigation</p><h3>Transportation Map of Czechia</h3><p>Airports, roads and railways</p></figcaption>
+            </figure>
+            <figure class="cartography-card">
+              <a class="cartography-image" href="assets/cartography/07.webp" target="_blank" rel="noopener noreferrer" aria-label="View Internet Coverage, Moravian-Silesian Region · map and infographic">
+                <img src="assets/cartography/07.webp" width="1800" height="1350" alt="Internet Coverage — Moravian-Silesian Region · map and infographic" loading="lazy" decoding="async">
+                <span aria-hidden="true">↗</span>
+              </a>
+              <figcaption><p class="micro-label">Thematic cartography</p><h3>Internet Coverage</h3><p>Moravian-Silesian Region · map and infographic</p></figcaption>
+            </figure>
+            <figure class="cartography-card">
+              <a class="cartography-image" href="assets/cartography/08.webp" target="_blank" rel="noopener noreferrer" aria-label="View UPOL Envelopa Campus, Campus navigation · Olomouc, Czechia">
+                <img src="assets/cartography/08.webp" width="1272" height="1800" alt="UPOL Envelopa Campus — Campus navigation · Olomouc, Czechia" loading="lazy" decoding="async">
+                <span aria-hidden="true">↗</span>
+              </a>
+              <figcaption><p class="micro-label">Transport &amp; navigation</p><h3>UPOL Envelopa Campus</h3><p>Campus navigation · Olomouc, Czechia</p></figcaption>
+            </figure>
+            <figure class="cartography-card">
+              <a class="cartography-image" href="assets/cartography/09.webp" target="_blank" rel="noopener noreferrer" aria-label="View Fogo and Santiago Transport and Settlement Map, Cabo Verde">
+                <img src="assets/cartography/09.webp" width="1754" height="1241" alt="Fogo and Santiago Transport and Settlement Map — Cabo Verde" loading="lazy" decoding="async">
+                <span aria-hidden="true">↗</span>
+              </a>
+              <figcaption><p class="micro-label">Transport &amp; navigation</p><h3>Fogo and Santiago Transport and Settlement Map</h3><p>Cabo Verde</p></figcaption>
+            </figure>
+            <figure class="cartography-card">
+              <a class="cartography-image" href="assets/cartography/10.webp" target="_blank" rel="noopener noreferrer" aria-label="View Topographic Map of Olomouc, Czechia · urban topography and points of interest">
+                <img src="assets/cartography/10.webp" width="1800" height="1272" alt="Topographic Map of Olomouc — Czechia · urban topography and points of interest" loading="lazy" decoding="async">
+                <span aria-hidden="true">↗</span>
+              </a>
+              <figcaption><p class="micro-label">Transport &amp; navigation</p><h3>Topographic Map of Olomouc</h3><p>Czechia · urban topography and points of interest</p></figcaption>
+            </figure>
+            <figure class="cartography-card">
+              <a class="cartography-image" href="assets/cartography/11.webp" target="_blank" rel="noopener noreferrer" aria-label="View Demographics of the Czech Republic, Age and sex structure · proportional pie symbols">
+                <img src="assets/cartography/11.webp" width="1754" height="1241" alt="Demographics of the Czech Republic — Age and sex structure · proportional pie symbols" loading="lazy" decoding="async">
+                <span aria-hidden="true">↗</span>
+              </a>
+              <figcaption><p class="micro-label">Thematic cartography</p><h3>Demographics of the Czech Republic</h3><p>Age and sex structure · proportional pie symbols</p></figcaption>
+            </figure>
+            <figure class="cartography-card">
+              <a class="cartography-image" href="assets/cartography/12.webp" target="_blank" rel="noopener noreferrer" aria-label="View Population Distribution in Germany, 2023 · population cartogram">
+                <img src="assets/cartography/12.webp" width="1273" height="1800" alt="Population Distribution in Germany — 2023 · population cartogram" loading="lazy" decoding="async">
+                <span aria-hidden="true">↗</span>
+              </a>
+              <figcaption><p class="micro-label">Thematic cartography</p><h3>Population Distribution in Germany</h3><p>2023 · population cartogram</p></figcaption>
+            </figure>
+            <figure class="cartography-card">
+              <a class="cartography-image" href="assets/cartography/13.webp" target="_blank" rel="noopener noreferrer" aria-label="View Walkability in Dhaka City, Walking-time isochrones · Bangladesh">
+                <img src="assets/cartography/13.webp" width="1273" height="1800" alt="Walkability in Dhaka City — Walking-time isochrones · Bangladesh" loading="lazy" decoding="async">
+                <span aria-hidden="true">↗</span>
+              </a>
+              <figcaption><p class="micro-label">Transport &amp; navigation</p><h3>Walkability in Dhaka City</h3><p>Walking-time isochrones · Bangladesh</p></figcaption>
+            </figure>
+            <figure class="cartography-card">
+              <a class="cartography-image" href="assets/cartography/14.webp" target="_blank" rel="noopener noreferrer" aria-label="View Disaster Risk Index of Bangladesh, Multi-hazard risk mapping">
+                <img src="assets/cartography/14.webp" width="986" height="1394" alt="Disaster Risk Index of Bangladesh — Multi-hazard risk mapping" loading="lazy" decoding="async">
+                <span aria-hidden="true">↗</span>
+              </a>
+              <figcaption><p class="micro-label">Disaster &amp; environment</p><h3>Disaster Risk Index of Bangladesh</h3><p>Multi-hazard risk mapping</p></figcaption>
+            </figure>
+            <figure class="cartography-card">
+              <a class="cartography-image" href="assets/cartography/15.webp" target="_blank" rel="noopener noreferrer" aria-label="View Demographics of the Czech Republic, Age and sex structure · graduated bar charts">
+                <img src="assets/cartography/15.webp" width="1800" height="1274" alt="Demographics of the Czech Republic — Age and sex structure · graduated bar charts" loading="lazy" decoding="async">
+                <span aria-hidden="true">↗</span>
+              </a>
+              <figcaption><p class="micro-label">Thematic cartography</p><h3>Demographics of the Czech Republic</h3><p>Age and sex structure · graduated bar charts</p></figcaption>
+            </figure></div>
+          <p class="gallery-credit">Maps and visualisations by Md. Jakir Hossain. Original data-source credits are retained on each design.</p>
+        </section>
         <details class="repository-directory">
           <summary>More projects on GitHub <span>6 repositories</span></summary>
           <ul class="repository-list">
@@ -809,9 +932,9 @@
             <h3>Geospatial and Remote Sensing Specialist</h3>
             <p class="organisation">Food and Agriculture Organization of the United Nations</p>
             <p class="place">Geospatial Unit · Land and Water Division · Rome, Italy</p>
-            <p>My assignment with the GEF Food Systems Integrated Program, co-led by FAO and IFAD, focuses on helping country teams choose monitoring indicators and datasets, coordinating technical requests and maintaining resources on FAO’s Agro-Informatics Platform.</p>
-            <p><strong>Yemen.</strong> The work includes Tableau dashboards for agricultural monitoring and the Food Security Response and Resilience Project (FSRRP). A multi-task model uses Sentinel-2 images from multiple dates to map parcels by predicting field extent, boundaries and distance to the nearest boundary.</p>
-            <p><strong>Syria and Bangladesh.</strong> The assignment includes prioritising farmland for mine clearance in Syria and using radar imagery to examine surface deformation and map potential conflict-related damage in both countries.</p>
+            <p>My assignment with the GEF Food Systems Integrated Program, co-led by FAO and IFAD, will focus on helping country teams choose monitoring indicators and datasets, coordinating technical requests and maintaining resources on FAO’s Agro-Informatics Platform.</p>
+            <p><strong>Yemen.</strong> The planned work includes dashboards for agricultural monitoring and the Food Security Response and Resilience Project (FSRRP). A planned multi-task model will use Sentinel-2 images from multiple dates to map parcels by predicting field extent, boundaries and distance to the nearest boundary.</p>
+            <p><strong>Syria and Bangladesh.</strong> The assignment will include prioritising farmland for mine clearance in Syria and using radar imagery to examine surface deformation and map potential conflict-related damage in both countries.</p>
             <div class="tags"><span>GEF · FSIP</span><span>Radar remote sensing</span><span>Deep learning</span></div>
           </article>
           <article class="timeline-item" id="fao-internship">
@@ -1143,9 +1266,10 @@
       document.getElementById('role-period').textContent = 'JAN – APR 2027';
       document.getElementById('role-name').textContent = 'Geospatial and Remote Sensing Specialist';
       const badge = document.getElementById('appointment-label');
-      if (active) badge.textContent = 'CURRENT';
-      else badge.remove();
+      const workBadge = document.getElementById('work-appointment-label');
+      [badge, workBadge].forEach((el) => { if (!el) return; if (active) el.textContent = 'CURRENT'; else el.remove(); });
     })();
     </script>
   </body>
 </html>
+
